@@ -6,7 +6,7 @@ import ProfilePage from './pages/ProfilePage';
 import bgImage from './assets/chat-app-assets/bgImage.svg'; 
 
 const App = () => {
-  console.log("Hi");
+
   return (
     <div
       className="bg-contain bg-no-repeat min-h-screen"
